@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="52a7bf13-5018-4a05-84c6-8d69fe83691b" name="Moto@LONDON 2026-12-01 07:50:19" runUser="London\Moto" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-01T07:50:19.4246771+09:00" queuing="2026-12-01T07:50:19.4246806+09:00" start="2026-12-01T07:50:18.1381913+09:00" finish="2026-12-01T07:50:19.4864576+09:00" />
+  <TestSettings name="default" id="1a171ded-4025-4397-862c-e4cb16860b04">
+    <Deployment runDeploymentRoot="Moto_LONDON_2026-12-01_07_50_19" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="69104d13-cdd3-4b7f-a9b3-60d6af8bfc0e" testId="d4e5e26c-e64c-acd4-71a5-4c59fe9ff775" testName="BuildingGIS.UnitTests.GeoPointTests.InvalidPoint_Throws" computerName="LONDON" duration="00:00:00.0002710" startTime="2026-12-01T07:50:19.4032670+09:00" endTime="2026-12-01T07:50:19.4032699+09:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="69104d13-cdd3-4b7f-a9b3-60d6af8bfc0e" />
+    <UnitTestResult executionId="ed5b1ca6-8a7a-4e9f-b2bc-2348dff5c8ce" testId="db974387-680f-828c-c0b4-061cf3554468" testName="BuildingGIS.UnitTests.GeoPointTests.BoundaryValues(lon: 180.00000009999999, lat: 0, expected: False)" computerName="LONDON" duration="00:00:00.0000082" startTime="2026-12-01T07:50:19.3755981+09:00" endTime="2026-12-01T07:50:19.3756009+09:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ed5b1ca6-8a7a-4e9f-b2bc-2348dff5c8ce" />
+    <UnitTestResult executionId="de3acaac-2068-4415-b42c-17e10befc726" testId="685f4e1b-3881-2044-9c19-16275b32dd9f" testName="BuildingGIS.UnitTests.GeoPointTests.BoundaryValues(lon: 0, lat: -90.000000099999994, expected: False)" computerName="LONDON" duration="00:00:00.0000085" startTime="2026-12-01T07:50:19.3755633+09:00" endTime="2026-12-01T07:50:19.3755661+09:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="de3acaac-2068-4415-b42c-17e10befc726" />
+    <UnitTestResult executionId="1df71883-b4d3-4144-b9d2-477575d351a8" testId="1ca65d60-0d60-fc05-11ff-313444ee01ae" testName="BuildingGIS.UnitTests.GeoPointTests.BoundaryValues(lon: NaN, lat: 0, expected: False)" computerName="LONDON" duration="00:00:00.0000101" startTime="2026-12-01T07:50:19.3755330+09:00" endTime="2026-12-01T07:50:19.3755358+09:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1df71883-b4d3-4144-b9d2-477575d351a8" />
+    <UnitTestResult executionId="a2bbcb7d-cc99-4334-b2db-f68dd365e1b5" testId="b675c177-53dd-6be3-af11-34c6d6aa06b1" testName="BuildingGIS.UnitTests.GeoPointTests.BoundaryValues(lon: 180, lat: 90, expected: True)" computerName="LONDON" duration="00:00:00.0020837" startTime="2026-12-01T07:50:19.3752713+09:00" endTime="2026-12-01T07:50:19.3752743+09:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a2bbcb7d-cc99-4334-b2db-f68dd365e1b5" />
+    <UnitTestResult executionId="6ae4c784-bd6e-4c25-a6a0-7bc8ee49b922" testId="1bd15f0a-58f1-bb98-0880-62c1cca0f64c" testName="BuildingGIS.UnitTests.GeoPointTests.TokyoStationPoint_IsAccepted" computerName="LONDON" duration="00:00:00.0000608" startTime="2026-12-01T07:50:19.4034057+09:00" endTime="2026-12-01T07:50:19.4034085+09:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6ae4c784-bd6e-4c25-a6a0-7bc8ee49b922" />
+    <UnitTestResult executionId="c7dc8515-1f2e-403d-a8d5-0868bee17130" testId="096f02a8-b76c-66de-49c0-30aa7ff72c96" testName="BuildingGIS.UnitTests.GeoPointTests.BoundaryValues(lon: -180, lat: -90, expected: True)" computerName="LONDON" duration="00:00:00.0000083" startTime="2026-12-01T07:50:19.3756318+09:00" endTime="2026-12-01T07:50:19.3756346+09:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c7dc8515-1f2e-403d-a8d5-0868bee17130" />
+    <UnitTestResult executionId="4433b0ee-7738-4e60-bca9-0bdd8738e3d5" testId="d94814d2-8795-23a5-d933-c5fade05b959" testName="BuildingGIS.UnitTests.GeoPointTests.SwappedCoordinates_Rejected" computerName="LONDON" duration="00:00:00.0000674" startTime="2026-12-01T07:50:19.3757141+09:00" endTime="2026-12-01T07:50:19.3757169+09:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4433b0ee-7738-4e60-bca9-0bdd8738e3d5" />
+    <UnitTestResult executionId="ea516e2f-f4a4-4883-ba1a-ba732c7987d2" testId="768906c8-acf2-df04-7fc2-5ebd4f123fb9" testName="BuildingGIS.UnitTests.BboxTests.MinGreaterThanMax_Rejected" computerName="LONDON" duration="00:00:00.0053937" startTime="2026-12-01T07:50:19.3718957+09:00" endTime="2026-12-01T07:50:19.3718985+09:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ea516e2f-f4a4-4883-ba1a-ba732c7987d2" />
+    <UnitTestResult executionId="ade8bd7f-670f-4d86-a62a-501be38009ed" testId="2dd10201-0ff0-5ac4-244d-0ddebaf466fb" testName="BuildingGIS.UnitTests.GeoPointTests.BoundaryValues(lon: 0, lat: ∞, expected: False)" computerName="LONDON" duration="00:00:00.0001932" startTime="2026-12-01T07:50:19.3754980+09:00" endTime="2026-12-01T07:50:19.3755009+09:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ade8bd7f-670f-4d86-a62a-501be38009ed" />
+    <UnitTestResult executionId="0cb9e59e-8c45-4d22-a0d8-ec4d664d58c0" testId="65b5ecb6-9b99-6869-d577-f6bed51f6086" testName="BuildingGIS.UnitTests.ResultTests.Fail_CarriesCorrelationId" computerName="LONDON" duration="00:00:00.0024939" startTime="2026-12-01T07:50:19.4034481+09:00" endTime="2026-12-01T07:50:19.4034509+09:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0cb9e59e-8c45-4d22-a0d8-ec4d664d58c0" />
+    <UnitTestResult executionId="1cedeb5c-c288-4556-b373-542d221fb375" testId="d025dcb2-7d57-4138-f444-d7916585290a" testName="BuildingGIS.UnitTests.BboxTests.Contains_IsBoundaryInclusive" computerName="LONDON" duration="00:00:00.0034308" startTime="2026-12-01T07:50:19.3642904+09:00" endTime="2026-12-01T07:50:19.3643159+09:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1cedeb5c-c288-4556-b373-542d221fb375" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="BuildingGIS.UnitTests.ResultTests.Fail_CarriesCorrelationId" storage="c:\users\moto\documents\projects\bill-gis\tests\buildinggis.unittests\bin\debug\net10.0\buildinggis.unittests.dll" id="65b5ecb6-9b99-6869-d577-f6bed51f6086">
+      <Execution id="0cb9e59e-8c45-4d22-a0d8-ec4d664d58c0" />
+      <TestMethod codeBase="C:\Users\Moto\Documents\Projects\Bill-GIS\tests\BuildingGIS.UnitTests\bin\Debug\net10.0\BuildingGIS.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildingGIS.UnitTests.ResultTests" name="Fail_CarriesCorrelationId" />
+    </UnitTest>
+    <UnitTest name="BuildingGIS.UnitTests.GeoPointTests.BoundaryValues(lon: 0, lat: ∞, expected: False)" storage="c:\users\moto\documents\projects\bill-gis\tests\buildinggis.unittests\bin\debug\net10.0\buildinggis.unittests.dll" id="2dd10201-0ff0-5ac4-244d-0ddebaf466fb">
+      <Execution id="ade8bd7f-670f-4d86-a62a-501be38009ed" />
+      <TestMethod codeBase="C:\Users\Moto\Documents\Projects\Bill-GIS\tests\BuildingGIS.UnitTests\bin\Debug\net10.0\BuildingGIS.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildingGIS.UnitTests.GeoPointTests" name="BoundaryValues" />
+    </UnitTest>
+    <UnitTest name="BuildingGIS.UnitTests.GeoPointTests.BoundaryValues(lon: 180, lat: 90, expected: True)" storage="c:\users\moto\documents\projects\bill-gis\tests\buildinggis.unittests\bin\debug\net10.0\buildinggis.unittests.dll" id="b675c177-53dd-6be3-af11-34c6d6aa06b1">
+      <Execution id="a2bbcb7d-cc99-4334-b2db-f68dd365e1b5" />
+      <TestMethod codeBase="C:\Users\Moto\Documents\Projects\Bill-GIS\tests\BuildingGIS.UnitTests\bin\Debug\net10.0\BuildingGIS.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildingGIS.UnitTests.GeoPointTests" name="BoundaryValues" />
+    </UnitTest>
+    <UnitTest name="BuildingGIS.UnitTests.BboxTests.Contains_IsBoundaryInclusive" storage="c:\users\moto\documents\projects\bill-gis\tests\buildinggis.unittests\bin\debug\net10.0\buildinggis.unittests.dll" id="d025dcb2-7d57-4138-f444-d7916585290a">
+      <Execution id="1cedeb5c-c288-4556-b373-542d221fb375" />
+      <TestMethod codeBase="C:\Users\Moto\Documents\Projects\Bill-GIS\tests\BuildingGIS.UnitTests\bin\Debug\net10.0\BuildingGIS.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildingGIS.UnitTests.BboxTests" name="Contains_IsBoundaryInclusive" />
+    </UnitTest>
+    <UnitTest name="BuildingGIS.UnitTests.GeoPointTests.BoundaryValues(lon: 0, lat: -90.000000099999994, expected: False)" storage="c:\users\moto\documents\projects\bill-gis\tests\buildinggis.unittests\bin\debug\net10.0\buildinggis.unittests.dll" id="685f4e1b-3881-2044-9c19-16275b32dd9f">
+      <Execution id="de3acaac-2068-4415-b42c-17e10befc726" />
+      <TestMethod codeBase="C:\Users\Moto\Documents\Projects\Bill-GIS\tests\BuildingGIS.UnitTests\bin\Debug\net10.0\BuildingGIS.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildingGIS.UnitTests.GeoPointTests" name="BoundaryValues" />
+    </UnitTest>
+    <UnitTest name="BuildingGIS.UnitTests.GeoPointTests.TokyoStationPoint_IsAccepted" storage="c:\users\moto\documents\projects\bill-gis\tests\buildinggis.unittests\bin\debug\net10.0\buildinggis.unittests.dll" id="1bd15f0a-58f1-bb98-0880-62c1cca0f64c">
+      <Execution id="6ae4c784-bd6e-4c25-a6a0-7bc8ee49b922" />
+      <TestMethod codeBase="C:\Users\Moto\Documents\Projects\Bill-GIS\tests\BuildingGIS.UnitTests\bin\Debug\net10.0\BuildingGIS.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildingGIS.UnitTests.GeoPointTests" name="TokyoStationPoint_IsAccepted" />
+    </UnitTest>
+    <UnitTest name="BuildingGIS.UnitTests.GeoPointTests.BoundaryValues(lon: 180.00000009999999, lat: 0, expected: False)" storage="c:\users\moto\documents\projects\bill-gis\tests\buildinggis.unittests\bin\debug\net10.0\buildinggis.unittests.dll" id="db974387-680f-828c-c0b4-061cf3554468">
+      <Execution id="ed5b1ca6-8a7a-4e9f-b2bc-2348dff5c8ce" />
+      <TestMethod codeBase="C:\Users\Moto\Documents\Projects\Bill-GIS\tests\BuildingGIS.UnitTests\bin\Debug\net10.0\BuildingGIS.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildingGIS.UnitTests.GeoPointTests" name="BoundaryValues" />
+    </UnitTest>
+    <UnitTest name="BuildingGIS.UnitTests.GeoPointTests.BoundaryValues(lon: -180, lat: -90, expected: True)" storage="c:\users\moto\documents\projects\bill-gis\tests\buildinggis.unittests\bin\debug\net10.0\buildinggis.unittests.dll" id="096f02a8-b76c-66de-49c0-30aa7ff72c96">
+      <Execution id="c7dc8515-1f2e-403d-a8d5-0868bee17130" />
+      <TestMethod codeBase="C:\Users\Moto\Documents\Projects\Bill-GIS\tests\BuildingGIS.UnitTests\bin\Debug\net10.0\BuildingGIS.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildingGIS.UnitTests.GeoPointTests" name="BoundaryValues" />
+    </UnitTest>
+    <UnitTest name="BuildingGIS.UnitTests.BboxTests.MinGreaterThanMax_Rejected" storage="c:\users\moto\documents\projects\bill-gis\tests\buildinggis.unittests\bin\debug\net10.0\buildinggis.unittests.dll" id="768906c8-acf2-df04-7fc2-5ebd4f123fb9">
+      <Execution id="ea516e2f-f4a4-4883-ba1a-ba732c7987d2" />
+      <TestMethod codeBase="C:\Users\Moto\Documents\Projects\Bill-GIS\tests\BuildingGIS.UnitTests\bin\Debug\net10.0\BuildingGIS.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildingGIS.UnitTests.BboxTests" name="MinGreaterThanMax_Rejected" />
+    </UnitTest>
+    <UnitTest name="BuildingGIS.UnitTests.GeoPointTests.SwappedCoordinates_Rejected" storage="c:\users\moto\documents\projects\bill-gis\tests\buildinggis.unittests\bin\debug\net10.0\buildinggis.unittests.dll" id="d94814d2-8795-23a5-d933-c5fade05b959">
+      <Execution id="4433b0ee-7738-4e60-bca9-0bdd8738e3d5" />
+      <TestMethod codeBase="C:\Users\Moto\Documents\Projects\Bill-GIS\tests\BuildingGIS.UnitTests\bin\Debug\net10.0\BuildingGIS.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildingGIS.UnitTests.GeoPointTests" name="SwappedCoordinates_Rejected" />
+    </UnitTest>
+    <UnitTest name="BuildingGIS.UnitTests.GeoPointTests.BoundaryValues(lon: NaN, lat: 0, expected: False)" storage="c:\users\moto\documents\projects\bill-gis\tests\buildinggis.unittests\bin\debug\net10.0\buildinggis.unittests.dll" id="1ca65d60-0d60-fc05-11ff-313444ee01ae">
+      <Execution id="1df71883-b4d3-4144-b9d2-477575d351a8" />
+      <TestMethod codeBase="C:\Users\Moto\Documents\Projects\Bill-GIS\tests\BuildingGIS.UnitTests\bin\Debug\net10.0\BuildingGIS.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildingGIS.UnitTests.GeoPointTests" name="BoundaryValues" />
+    </UnitTest>
+    <UnitTest name="BuildingGIS.UnitTests.GeoPointTests.InvalidPoint_Throws" storage="c:\users\moto\documents\projects\bill-gis\tests\buildinggis.unittests\bin\debug\net10.0\buildinggis.unittests.dll" id="d4e5e26c-e64c-acd4-71a5-4c59fe9ff775">
+      <Execution id="69104d13-cdd3-4b7f-a9b3-60d6af8bfc0e" />
+      <TestMethod codeBase="C:\Users\Moto\Documents\Projects\Bill-GIS\tests\BuildingGIS.UnitTests\bin\Debug\net10.0\BuildingGIS.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildingGIS.UnitTests.GeoPointTests" name="InvalidPoint_Throws" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="d4e5e26c-e64c-acd4-71a5-4c59fe9ff775" executionId="69104d13-cdd3-4b7f-a9b3-60d6af8bfc0e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="db974387-680f-828c-c0b4-061cf3554468" executionId="ed5b1ca6-8a7a-4e9f-b2bc-2348dff5c8ce" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="685f4e1b-3881-2044-9c19-16275b32dd9f" executionId="de3acaac-2068-4415-b42c-17e10befc726" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1ca65d60-0d60-fc05-11ff-313444ee01ae" executionId="1df71883-b4d3-4144-b9d2-477575d351a8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b675c177-53dd-6be3-af11-34c6d6aa06b1" executionId="a2bbcb7d-cc99-4334-b2db-f68dd365e1b5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1bd15f0a-58f1-bb98-0880-62c1cca0f64c" executionId="6ae4c784-bd6e-4c25-a6a0-7bc8ee49b922" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="096f02a8-b76c-66de-49c0-30aa7ff72c96" executionId="c7dc8515-1f2e-403d-a8d5-0868bee17130" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d94814d2-8795-23a5-d933-c5fade05b959" executionId="4433b0ee-7738-4e60-bca9-0bdd8738e3d5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="768906c8-acf2-df04-7fc2-5ebd4f123fb9" executionId="ea516e2f-f4a4-4883-ba1a-ba732c7987d2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2dd10201-0ff0-5ac4-244d-0ddebaf466fb" executionId="ade8bd7f-670f-4d86-a62a-501be38009ed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="65b5ecb6-9b99-6869-d577-f6bed51f6086" executionId="0cb9e59e-8c45-4d22-a0d8-ec4d664d58c0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d025dcb2-7d57-4138-f444-d7916585290a" executionId="1cedeb5c-c288-4556-b373-542d221fb375" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="一覧に存在しない結果" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="読み込まれたすべての結果" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="12" executed="12" passed="12" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 10.0.13)&#xD;
+[xUnit.net 00:00:00.06]   Discovering: BuildingGIS.UnitTests&#xD;
+[xUnit.net 00:00:00.14]   Discovered:  BuildingGIS.UnitTests&#xD;
+[xUnit.net 00:00:00.14]   Starting:    BuildingGIS.UnitTests&#xD;
+[xUnit.net 00:00:00.27]   Finished:    BuildingGIS.UnitTests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

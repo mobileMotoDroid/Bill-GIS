@@ -1,0 +1,181 @@
+<Window x:Class="BuildingGIS.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mapsui="clr-namespace:Mapsui.UI.Wpf;assembly=Mapsui.UI.Wpf"
+        Title="BuildingGIS" Width="1400" Height="900"
+        Background="{StaticResource Md3Surface}"
+        FontFamily="{StaticResource Md3Font}">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Top app bar -->
+        <Border Background="{StaticResource Md3Primary}" Padding="16,10">
+            <DockPanel>
+                <TextBlock Text="BuildingGIS" Foreground="{StaticResource Md3OnPrimary}"
+                           FontSize="20" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                <TextBlock Text="{Binding UserText}" Foreground="{StaticResource Md3OnPrimary}"
+                           FontSize="12" VerticalAlignment="Center" DockPanel.Dock="Right"/>
+            </DockPanel>
+        </Border>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Map pane -->
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Border Style="{StaticResource Md3Card}" Margin="8">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBox Width="280" Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.AutomationId="SearchBox"/>
+                        <Button Content="検索" Margin="8,0,0,0" Command="{Binding SearchCommand}"
+                                AutomationProperties.AutomationId="SearchButton"/>
+                        <Button Content="プロジェクト更新" Style="{StaticResource Md3TonalButton}"
+                                Margin="8,0,0,0" Command="{Binding RefreshProjectsCommand}"/>
+                    </StackPanel>
+                </Border>
+                <mapsui:MapControl x:Name="MapControl" Grid.Row="1" Margin="8"/>
+            </Grid>
+
+            <!-- Side panels -->
+            <TabControl Grid.Column="1" Margin="0,8,8,8" AutomationProperties.AutomationId="SideTabs">
+                <TabItem Header="プロジェクト">
+                    <ListBox ItemsSource="{Binding ProjectItems}" Margin="8">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Margin="4">
+                                    <TextBlock Text="{Binding Name}" Style="{StaticResource Md3TitleMedium}"/>
+                                    <TextBlock Style="{StaticResource Md3BodyMedium}">
+                                        <Run Text="{Binding Code}"/><Run Text=" / "/>
+                                        <Run Text="{Binding Status}"/><Run Text=" / "/>
+                                        <Run Text="{Binding BranchId}"/>
+                                    </TextBlock>
+                                </StackPanel>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </TabItem>
+                <TabItem Header="検索結果">
+                    <ListBox ItemsSource="{Binding SearchHits}" Margin="8">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding Label}" Style="{StaticResource Md3BodyLarge}" Margin="4"/>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </TabItem>
+                <TabItem Header="取込">
+                    <StackPanel Margin="12">
+                        <TextBlock Text="CSVファイルパス" Style="{StaticResource Md3LabelLarge}"/>
+                        <TextBox Text="{Binding ImportPath, UpdateSourceTrigger=PropertyChanged}"/>
+                        <TextBlock Text="マッピング (buildings/projects/sales_records)" Margin="0,8,0,0"
+                                   Style="{StaticResource Md3LabelLarge}"/>
+                        <TextBox Text="{Binding ImportMapping, UpdateSourceTrigger=PropertyChanged}"/>
+                        <StackPanel Orientation="Horizontal" Margin="0,12,0,0">
+                            <Button Content="検証" Command="{Binding ValidateImportCommand}"/>
+                            <Button Content="取込" Style="{StaticResource Md3TonalButton}" Margin="8,0,0,0"
+                                    Command="{Binding CommitImportCommand}"/>
+                        </StackPanel>
+                        <TextBlock Text="{Binding ImportResult}" Margin="0,12,0,0" TextWrapping="Wrap"
+                                   Style="{StaticResource Md3BodyMedium}"/>
+                    </StackPanel>
+                </TabItem>
+                <TabItem Header="同期">
+                    <StackPanel Margin="12">
+                        <Button Content="基幹モック同期を実行" Command="{Binding RunSyncCommand}"/>
+                        <TextBlock Text="{Binding SyncStatus}" Margin="0,12,0,0" TextWrapping="Wrap"
+                                   Style="{StaticResource Md3BodyMedium}"/>
+                    </StackPanel>
+                </TabItem>
+                <TabItem Header="集計">
+                    <StackPanel Margin="12">
+                        <TextBlock Text="locationBasis (site/customer/branch)" Style="{StaticResource Md3LabelLarge}"/>
+                        <TextBox Text="{Binding LocationBasis, UpdateSourceTrigger=PropertyChanged}"/>
+                        <Button Content="集計実行" Margin="0,8,0,0" Command="{Binding RunAggregateCommand}"/>
+                        <TextBlock Text="{Binding AggregateSummary}" Margin="0,8,0,0"
+                                   Style="{StaticResource Md3BodyMedium}"/>
+                        <ListBox ItemsSource="{Binding AggregateItems}" Margin="0,8,0,0">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel Margin="4">
+                                        <TextBlock Text="{Binding BucketKey}" Style="{StaticResource Md3TitleMedium}"/>
+                                        <TextBlock Style="{StaticResource Md3BodyMedium}">
+                                            <Run Text="{Binding TotalAmountYen, StringFormat={}{0:#,0}}"/><Run Text=" 円 / GP "/>
+                                            <Run Text="{Binding GrossProfitYen, StringFormat={}{0:#,0}}"/><Run Text=" 円"/>
+                                        </TextBlock>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+                    </StackPanel>
+                </TabItem>
+                <TabItem Header="診断">
+                    <StackPanel Margin="12">
+                        <Button Content="診断情報を取得" Command="{Binding LoadDiagnosticsCommand}"/>
+                        <StackPanel DataContext="{Binding DiagnosticsData}" Margin="0,12,0,0">
+                            <TextBlock Style="{StaticResource Md3BodyMedium}"><Run Text="DB: "/><Run Text="{Binding DbPath}"/></TextBlock>
+                            <TextBlock Style="{StaticResource Md3BodyMedium}"><Run Text="schema: "/><Run Text="{Binding SchemaVersion}"/></TextBlock>
+                            <TextBlock Style="{StaticResource Md3BodyMedium}"><Run Text="sqlite: "/><Run Text="{Binding SqliteVersion}"/></TextBlock>
+                            <TextBlock Style="{StaticResource Md3BodyMedium}"><Run Text="spatialite: "/><Run Text="{Binding SpatialiteVersion}"/></TextBlock>
+                            <TextBlock Style="{StaticResource Md3BodyMedium}"><Run Text="journal: "/><Run Text="{Binding JournalMode}"/></TextBlock>
+                            <TextBlock Style="{StaticResource Md3BodyMedium}"><Run Text="FK: "/><Run Text="{Binding ForeignKeys}"/></TextBlock>
+                            <TextBlock Style="{StaticResource Md3BodyMedium}"><Run Text="書込可: "/><Run Text="{Binding WriteEnabled}"/></TextBlock>
+                            <ItemsControl ItemsSource="{Binding Messages}">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <TextBlock Text="{Binding}" Foreground="{StaticResource Md3Error}"/>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </StackPanel>
+                    </StackPanel>
+                </TabItem>
+                <TabItem Header="監査">
+                    <StackPanel Margin="8">
+                        <Button Content="監査ログ読込" Command="{Binding LoadAuditCommand}" Margin="4"/>
+                        <ListBox ItemsSource="{Binding AuditItems}">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel Margin="4">
+                                        <TextBlock Style="{StaticResource Md3BodyMedium}">
+                                            <Run Text="{Binding EventAt, StringFormat={}{0:u}}"/><Run Text=" "/>
+                                            <Run Text="{Binding Actor}"/><Run Text=" "/>
+                                            <Run Text="{Binding Action}"/><Run Text=" "/>
+                                            <Run Text="{Binding Result}"/>
+                                        </TextBlock>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+                    </StackPanel>
+                </TabItem>
+                <TabItem Header="出力">
+                    <StackPanel Margin="12">
+                        <TextBlock Text="出力先パス (.csv/.geojson)" Style="{StaticResource Md3LabelLarge}"/>
+                        <TextBox Text="{Binding ExportPath, UpdateSourceTrigger=PropertyChanged}"/>
+                        <TextBlock Text="形式 (csv/geojson)" Margin="0,8,0,0" Style="{StaticResource Md3LabelLarge}"/>
+                        <TextBox Text="{Binding ExportFormat, UpdateSourceTrigger=PropertyChanged}"/>
+                        <Button Content="出力" Margin="0,12,0,0" Command="{Binding RunExportCommand}"/>
+                        <TextBlock Text="{Binding ExportResult}" Margin="0,12,0,0" TextWrapping="Wrap"
+                                   Style="{StaticResource Md3BodyMedium}"/>
+                    </StackPanel>
+                </TabItem>
+            </TabControl>
+        </Grid>
+
+        <!-- Status bar -->
+        <Border Grid.Row="2" Background="{StaticResource Md3SurfaceContainerHigh}" Padding="12,6">
+            <TextBlock Text="{Binding StatusText}" Style="{StaticResource Md3BodyMedium}"/>
+        </Border>
+    </Grid>
+</Window>

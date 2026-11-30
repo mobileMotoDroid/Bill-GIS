@@ -1,0 +1,57 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Material Design 3 baseline light color scheme -->
+    <Color x:Key="Md3PrimaryColor">#FF6750A4</Color>
+    <Color x:Key="Md3OnPrimaryColor">#FFFFFFFF</Color>
+    <Color x:Key="Md3PrimaryContainerColor">#FFEADDFF</Color>
+    <Color x:Key="Md3OnPrimaryContainerColor">#FF21005D</Color>
+    <Color x:Key="Md3SecondaryColor">#FF625B71</Color>
+    <Color x:Key="Md3OnSecondaryColor">#FFFFFFFF</Color>
+    <Color x:Key="Md3SecondaryContainerColor">#FFE8DEF8</Color>
+    <Color x:Key="Md3OnSecondaryContainerColor">#FF1D192B</Color>
+    <Color x:Key="Md3TertiaryColor">#FF7D5260</Color>
+    <Color x:Key="Md3OnTertiaryColor">#FFFFFFFF</Color>
+    <Color x:Key="Md3TertiaryContainerColor">#FFFFD8E4</Color>
+    <Color x:Key="Md3OnTertiaryContainerColor">#FF31111D</Color>
+    <Color x:Key="Md3ErrorColor">#FFB3261E</Color>
+    <Color x:Key="Md3OnErrorColor">#FFFFFFFF</Color>
+    <Color x:Key="Md3ErrorContainerColor">#FFF9DEDC</Color>
+    <Color x:Key="Md3OnErrorContainerColor">#FF410E0B</Color>
+    <Color x:Key="Md3SurfaceColor">#FFFEF7FF</Color>
+    <Color x:Key="Md3OnSurfaceColor">#FF1D1B20</Color>
+    <Color x:Key="Md3OnSurfaceVariantColor">#FF49454F</Color>
+    <Color x:Key="Md3SurfaceDimColor">#FFDED8E1</Color>
+    <Color x:Key="Md3SurfaceContainerLowestColor">#FFFFFFFF</Color>
+    <Color x:Key="Md3SurfaceContainerLowColor">#FFF7F2FA</Color>
+    <Color x:Key="Md3SurfaceContainerColor">#FFF3EDF7</Color>
+    <Color x:Key="Md3SurfaceContainerHighColor">#FFECE6F0</Color>
+    <Color x:Key="Md3SurfaceContainerHighestColor">#FFE6E0E9</Color>
+    <Color x:Key="Md3OutlineColor">#FF79747E</Color>
+    <Color x:Key="Md3OutlineVariantColor">#FFCAC4D0</Color>
+
+    <SolidColorBrush x:Key="Md3Primary" Color="{StaticResource Md3PrimaryColor}"/>
+    <SolidColorBrush x:Key="Md3OnPrimary" Color="{StaticResource Md3OnPrimaryColor}"/>
+    <SolidColorBrush x:Key="Md3PrimaryContainer" Color="{StaticResource Md3PrimaryContainerColor}"/>
+    <SolidColorBrush x:Key="Md3OnPrimaryContainer" Color="{StaticResource Md3OnPrimaryContainerColor}"/>
+    <SolidColorBrush x:Key="Md3Secondary" Color="{StaticResource Md3SecondaryColor}"/>
+    <SolidColorBrush x:Key="Md3OnSecondary" Color="{StaticResource Md3OnSecondaryColor}"/>
+    <SolidColorBrush x:Key="Md3SecondaryContainer" Color="{StaticResource Md3SecondaryContainerColor}"/>
+    <SolidColorBrush x:Key="Md3OnSecondaryContainer" Color="{StaticResource Md3OnSecondaryContainerColor}"/>
+    <SolidColorBrush x:Key="Md3Tertiary" Color="{StaticResource Md3TertiaryColor}"/>
+    <SolidColorBrush x:Key="Md3TertiaryContainer" Color="{StaticResource Md3TertiaryContainerColor}"/>
+    <SolidColorBrush x:Key="Md3Error" Color="{StaticResource Md3ErrorColor}"/>
+    <SolidColorBrush x:Key="Md3OnError" Color="{StaticResource Md3OnErrorColor}"/>
+    <SolidColorBrush x:Key="Md3ErrorContainer" Color="{StaticResource Md3ErrorContainerColor}"/>
+    <SolidColorBrush x:Key="Md3OnErrorContainer" Color="{StaticResource Md3OnErrorContainerColor}"/>
+    <SolidColorBrush x:Key="Md3Surface" Color="{StaticResource Md3SurfaceColor}"/>
+    <SolidColorBrush x:Key="Md3OnSurface" Color="{StaticResource Md3OnSurfaceColor}"/>
+    <SolidColorBrush x:Key="Md3OnSurfaceVariant" Color="{StaticResource Md3OnSurfaceVariantColor}"/>
+    <SolidColorBrush x:Key="Md3SurfaceDim" Color="{StaticResource Md3SurfaceDimColor}"/>
+    <SolidColorBrush x:Key="Md3SurfaceContainerLowest" Color="{StaticResource Md3SurfaceContainerLowestColor}"/>
+    <SolidColorBrush x:Key="Md3SurfaceContainerLow" Color="{StaticResource Md3SurfaceContainerLowColor}"/>
+    <SolidColorBrush x:Key="Md3SurfaceContainer" Color="{StaticResource Md3SurfaceContainerColor}"/>
+    <SolidColorBrush x:Key="Md3SurfaceContainerHigh" Color="{StaticResource Md3SurfaceContainerHighColor}"/>
+    <SolidColorBrush x:Key="Md3SurfaceContainerHighest" Color="{StaticResource Md3SurfaceContainerHighestColor}"/>
+    <SolidColorBrush x:Key="Md3Outline" Color="{StaticResource Md3OutlineColor}"/>
+    <SolidColorBrush x:Key="Md3OutlineVariant" Color="{StaticResource Md3OutlineVariantColor}"/>
+</ResourceDictionary>

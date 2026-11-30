@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BuildingGIS.Domain\BuildingGIS.Domain.csproj" />
+    <ProjectReference Include="..\BuildingGIS.Contracts\BuildingGIS.Contracts.csproj" />
+  </ItemGroup>
+</Project>

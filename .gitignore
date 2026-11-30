@@ -1,0 +1,14 @@
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+*.trx
+!evidence/**/*.trx
+*.db
+*.db-wal
+*.db-shm
+evidence/*/work/
+packages/
+out/
+publish/
