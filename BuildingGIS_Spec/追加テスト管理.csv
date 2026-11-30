@@ -1,0 +1,46 @@
+﻿ID,Phase,観点,操作,期待結果,状態
+DB-T01,1,初期生成,空フォルダで初回起動,schema・空間metadata・FK・WALを確認,NOT_RUN
+DB-T02,1,migration,旧版fixtureを更新し再起動,データ保持、履歴一意、再起動で再適用なし,NOT_RUN
+DB-T03,1,拡張ロード,DLL欠落/異なるアーキテクチャ,安全な診断、書込禁止,NOT_RUN
+DB-T04,1,外部キー,存在しない案件へ売上挿入,制約拒否、件数不変,NOT_RUN
+DB-T05,1,rollback,監査登録直前に例外注入,本体・監査・カーソル全て未反映,NOT_RUN
+DB-T06,1,WAL,読取中に別接続でcommit,読取snapshot整合、新規読取で反映,NOT_RUN
+DB-T07,1,並列読取,4読取と取込を並行,不整合なし、接続非共有,NOT_RUN
+DB-T08,1,書込競合,別接続でwrite lock保持,制限付き再試行後BUSY、UI応答,NOT_RUN
+DB-T09,1,ロック復旧,ロック解除後に再試行,重複せず成功,NOT_RUN
+DB-T10,1,キュー,100更新を並行要求,単一書込・順序・取消を検証,NOT_RUN
+DB-T11,1,大量取込,10万建物の固定seed,件数一致、失敗行記録,NOT_RUN
+DB-T12,1,範囲検索,10万建物のbbox検索,p95 2秒以内暫定、正解集合一致,NOT_RUN
+DB-T13,1,RTree,位置更新・削除・rollback,旧位置なし、新位置一致、索引整合,NOT_RUN
+DB-T14,1,座標,既知座標と逆変換,許容誤差はPoCで確定、軸逆転拒否,NOT_RUN
+DB-T15,1,金額,1000円-600円、long上限付近,400円、桁溢れ拒否、REALなし,NOT_RUN
+DB-T16,1,丸め,正負の端数・税率fixture,承認規則一致、未確定なら受入保留,NOT_RUN
+DB-T17,1,backup,WAL未checkpointでバックアップ,commit済み行含む、整合性検査成功,NOT_RUN
+DB-T18,1,restore,別フォルダに復元,件数・金額・座標・添付hash一致,NOT_RUN
+DB-T19,1,異常終了,commit前後で子プロセス強制終了,未commitなし、commit済み保持,NOT_RUN
+DB-T20,1,容量不足,書込失敗を注入し隔離VMで検証,旧データ保持、書込停止案内,NOT_RUN
+DB-T21,1,破損,テストDBのコピーを破損,検知、原本保全、復元案内,NOT_RUN
+DB-T22,1,SQL注入,検索に引用符・SQL文字列,値扱い、データ変更なし,NOT_RUN
+DB-T23,1,ACL,別Windows標準ユーザーからDBアクセス,OS ACLで拒否、管理者限界明示,NOT_RUN
+DB-T24,1,暗号化,BitLocker等の承認構成を検査,承認済み保存・バックアップ保護を証跡化,NOT_RUN
+DB-T25,1,集計性能,100万明細の地域集計,正解一致、p95計測・暫定目標記録,NOT_RUN
+DB-T26,1,冪等,同じ取込を2回実行,重複なし、カーソル一致,NOT_RUN
+DB-T27,1,索引再構築,migration後に空間索引検査,候補・正確判定一致,NOT_RUN
+DB-T28,1,配布,クリーンWindows x64へ導入,開発SDKなしで起動,NOT_RUN
+DB-T29,1,Windows空間,点・面・境界・NULL fixture,期待集合一致、拡張version記録,NOT_RUN
+DB-T30,1,Repository,偽実装とSQLite実装の契約比較,同じ業務結果・エラー分類,NOT_RUN
+DB-T31,1,二重起動,同一DBで2プロセス起動,後発が書込せず案内,NOT_RUN
+DB-T32,1,共有パス,UNC/ネットワークドライブを指定,拒否、ローカルへ案内,NOT_RUN
+DB-T33,1,オフライン,全ネットワーク切断,取込済み一覧・分析使用可、鮮度表示,NOT_RUN
+DB-T34,1,権限,異なるscopeでID直接指定・出力,拒否、件数・金額漏洩なし,NOT_RUN
+DB-T35,1,添付,パストラバーサルとhash不一致,拒否、管理外ファイル非参照,NOT_RUN
+DB-T36,1,UI応答,長時間取込中に画面操作・取消,Dispatcher停止なし、コミット状態明示,NOT_RUN
+DB-T37,1,DPI,100/150/200%・1280×800,切れなし、キーボード操作可能,NOT_RUN
+DB-T38,1,MD3,明暗・高コントラスト切替,意味色・フォーカス・凡例を維持,NOT_RUN
+DB-T39,1,配賦,2棟の案件売上1000円,合計1000円、未配賦表示,NOT_RUN
+DB-T40,1,外部通信,既定無効で起動し通信監視,外部送信なし、許可先のみ接続,NOT_RUN
+DB-T41,1,取込改変,検証後CSVを書換,hash不一致で拒否,NOT_RUN
+DB-T42,1,終了,書込待ち・実行中に終了,安全な収束、再起動で整合,NOT_RUN
+DB-T43,1,移行失敗,migration途中で例外,旧版DB復元、再実行可能,NOT_RUN
+DB-T44,1,添付復元,manifest内添付を削除したバックアップ,検証失敗、切替なし,NOT_RUN
+DB-T45,1,境界,polygon境界点と外側点,境界含む、外側除外,NOT_RUN
